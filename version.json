@@ -1,7 +1,7 @@
 {
- "build": 12,
- "name": "1.0.12",
- "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-12.apk",
- "sha256": "6f29c7399598394eaee1538aebf0630ddf0f4f826bf2dde79f1a95e66c89b2ed",
- "news": "اللون بقى أخضر"
+ "build": 13,
+ "name": "1.0.13",
+ "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-13.apk",
+ "sha256": "242c81be84cbc3342c9f0cb5f05859e1bc824157e7b199ca21d1a4b788541dc3",
+ "news": "أيقونة جديدة: أزرق ووش أبيض"
 }
