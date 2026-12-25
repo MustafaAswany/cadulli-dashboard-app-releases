@@ -1,7 +1,7 @@
 {
- "build": 17,
- "name": "1.0.17",
- "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-17.apk",
- "sha256": "db66f5d98fdd3b6d34aa82d744587af7bf7d6c1cd6cb0f25990a8873774a56a4",
- "news": "اسم صاحب الحساب على كل تاب"
+ "build": 21,
+ "name": "1.0.21",
+ "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-21.apk",
+ "sha256": "0f3d8ea9cd257658c5d40c23486d12e66a881379749fab53408a68164adac088",
+ "news": "صوت الأوردر الجديد اللي المالك يختاره من الداشبورد بينزل لوحده على موبايل الفريق كله"
 }
