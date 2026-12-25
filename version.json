@@ -1,7 +1,7 @@
 {
- "build": 11,
- "name": "1.0.11",
- "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-11.apk",
- "sha256": "f093d875c784712f39563b0f6a5fd08eaee7a31bfba36256e2a1773e210aac4a",
- "news": "أول نسخة من داشبو: كل متاجرك في برنامج واحد"
+ "build": 12,
+ "name": "1.0.12",
+ "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-12.apk",
+ "sha256": "6f29c7399598394eaee1538aebf0630ddf0f4f826bf2dde79f1a95e66c89b2ed",
+ "news": "اللون بقى أخضر"
 }
