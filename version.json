@@ -1,7 +1,7 @@
 {
- "build": 35,
- "name": "1.0.35",
- "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-35.apk",
- "sha256": "a22c95ceb595885d1d09b439e5625a2aebb65b69e04950bbf45a54ae06cdd1a4",
- "news": "الإشعارات بتوصل للتليفون بطريقة جوجل الجديدة، ولو جوجل مش بترد داشبو بيشوف الجديد بنفسه كل 10 دقايق تقريبًا"
+ "build": 38,
+ "name": "1.0.38",
+ "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-38.apk",
+ "sha256": "bb41c8d74c508aead78c73e67512752d610e851c4aa6cf611220561d799aaaa0",
+ "news": "زرار الصوت بيغيّر صوت الإشعارات، و«يشتغل في الخلفية» بقى في الإعدادات"
 }
