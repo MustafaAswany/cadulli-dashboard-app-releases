@@ -1,7 +1,7 @@
 {
- "build": 28,
- "name": "1.0.28",
- "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-28.apk",
- "sha256": "b79f5b0b25395de8ff5cfb743ac6e662f694a17270f68d17cc1c01214ea6c9d5",
- "news": "صوت الأوردر بقى مع صوت الإشعارات والرنين حتى والبرنامج مفتوح، واللي تختاره من «شكل الشاشة» بيبقى صوت إشعاراتك"
+ "build": 35,
+ "name": "1.0.35",
+ "file": "https://raw.githubusercontent.com/MustafaAswany/cadulli-dashboard-app-releases/main/files/Dashboard-35.apk",
+ "sha256": "a22c95ceb595885d1d09b439e5625a2aebb65b69e04950bbf45a54ae06cdd1a4",
+ "news": "الإشعارات بتوصل للتليفون بطريقة جوجل الجديدة، ولو جوجل مش بترد داشبو بيشوف الجديد بنفسه كل 10 دقايق تقريبًا"
 }
